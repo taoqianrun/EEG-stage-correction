@@ -28,6 +28,7 @@ for method='AB'
     fprintf('Method %c passed. Input %d x %d. Relative stage identity error %.3g.\n', ...
         method,size(X,1),size(X,2),err);
 end
-fprintf('Synthetic inference check completed. This check does not assess diagnostic performance.\n');
+check_terminal_increment(root);
+fprintf('Synthetic inference checks passed for both methods.\n');
 end
 

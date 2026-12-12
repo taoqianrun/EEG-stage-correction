@@ -1,0 +1,4 @@
+# Classification only. See ENVIRONMENT.md for the tested environment.
+numpy
+scipy
+scikit-learn

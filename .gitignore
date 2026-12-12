@@ -1,0 +1,31 @@
+# Local research inputs and outputs
+private/
+data/
+results/
+outputs/
+*.csv
+!examples/synthetic_features.csv
+!examples/synthetic_inputs.csv
+!examples/synthetic_metadata.csv
+!examples/synthetic_splits.csv
+!examples/synthetic_stage_terms.csv
+*.xlsx
+*.xls
+*.mat
+!processor/inference_model.mat
+*.set
+*.fdt
+*.edf
+*.bdf
+*.eeg
+*.npy
+*.npz
+*.zip
+*.log
+*.fig
+*.asv
+# Local environments
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

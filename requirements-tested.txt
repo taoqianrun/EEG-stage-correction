@@ -1,0 +1,6 @@
+# Exact scientific stack used in this replay (64-bit Python 3.14.2 on Windows).
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
