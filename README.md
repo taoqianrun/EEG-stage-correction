@@ -1,6 +1,6 @@
 # Stage-specific EEG correction
 
-**Software candidate 1.1.0** · MATLAB inference and Python analysis · Frozen checkpoint shared by Methods A and B
+**Version 1.1.0** · MATLAB inference and Python analysis · Frozen checkpoint shared by Methods A and B
 
 Code accompanying *A stage-specific residual of adaptive EEG correction in eyes-closed recordings from participants with depression and healthy controls*.
 
@@ -71,6 +71,12 @@ R0 is defined by the fitting operation. A nonzero value alone cannot establish a
 - The package supports inference and the selected table comparisons above. It omits the training environment, intermediate training snapshots, external comparator implementations and the complete contamination simulator. The signed projections require separate known-addition results.
 - Access original recordings through the [MODMA provider](http://modma.lzu.edu.cn/data/index/) under the provider's terms. See [Cai et al., Scientific Data (2022)](https://doi.org/10.1038/s41597-022-01211-x). The repository contains no study recordings, participant-level study tables, clinical labels, real split assignments or study identity mappings. See [analysis inputs](ANALYSIS.md#which-inputs-are-needed) for the role of the review materials.
 
+## Citation and license
+
+The [citation file](CITATION.cff) lists the software authors and version. Cite version 1.1.0 when reporting results from this package.
+
+The project code, included trained parameters (`processor/inference_model.mat`), documentation and synthetic examples are distributed under the [MIT License](LICENSE). MATLAB and its toolboxes are separate dependencies covered by their own terms. Access to MODMA recordings and study-specific participant tables is governed separately. No rights to those data are granted here.
+
 ## Changes since 1.0.0
 
-This candidate adds checks for active and inactive terminal fits, a complete synthetic record, artificial analysis tables, input validation and study replay checks. It separates event decomposition from projection verification and treats non-finite predictors as missing within the original training-fold pipeline. The frozen checkpoint and all files under `processor/` are unchanged.
+Version 1.1.0 adds checks for active and inactive terminal fits, a complete synthetic record, artificial analysis tables, input validation and study replay checks. It separates event decomposition from projection verification and treats non-finite predictors as missing within the original training-fold pipeline. The frozen checkpoint and all files under `processor/` are unchanged.
